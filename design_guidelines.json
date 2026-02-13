@@ -1,0 +1,167 @@
+{
+  "project_name": "Application de Gestion de Photos Google Photos",
+  "design_philosophy": {
+    "identity": "E1: The Anti-AI Designer",
+    "core_principles": [
+      "Fusion over Imitation: Mix clean utility with cinematic depth.",
+      "Emotion First: The interface should feel 'precise' and 'trustworthy'.",
+      "Content is King: The photos are the heroes; the UI recedes.",
+      "Zoom In: Use focus details for duplicate comparison.",
+      "Negative Space: Generous padding to prevent data overwhelm."
+    ],
+    "archetype": "ARCHETYPE 2: THE PERFORMANCE PRO (Dark Mode Variant)",
+    "vibe": "Precision, Clarity, Organization, Control."
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h2": "text-3xl font-semibold tracking-tight",
+      "h3": "text-2xl font-medium",
+      "body_lg": "text-lg leading-relaxed",
+      "body": "text-base leading-relaxed text-muted-foreground",
+      "caption": "text-sm text-muted-foreground tracking-wide uppercase"
+    },
+    "imports": [
+      "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Manrope:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    ]
+  },
+  "colors": {
+    "theme": "dark",
+    "palette": {
+      "background": "#09090b",
+      "foreground": "#fafafa",
+      "card": "#121214",
+      "card_foreground": "#fafafa",
+      "popover": "#121214",
+      "popover_foreground": "#fafafa",
+      "primary": "#3b82f6",
+      "primary_foreground": "#ffffff",
+      "secondary": "#27272a",
+      "secondary_foreground": "#fafafa",
+      "muted": "#27272a",
+      "muted_foreground": "#a1a1aa",
+      "accent": "#27272a",
+      "accent_foreground": "#fafafa",
+      "destructive": "#ef4444",
+      "destructive_foreground": "#ffffff",
+      "border": "#27272a",
+      "input": "#27272a",
+      "ring": "#3b82f6",
+      "chart_1": "#3b82f6",
+      "chart_2": "#10b981",
+      "chart_3": "#f59e0b",
+      "chart_4": "#8b5cf6",
+      "chart_5": "#ec4899"
+    },
+    "gradients": {
+      "subtle_glow": "radial-gradient(circle at center, rgba(59, 130, 246, 0.15), transparent 70%)",
+      "card_hover": "linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 100%)"
+    }
+  },
+  "layout_strategies": {
+    "spacing_scale": {
+      "section_gap": "gap-12 md:gap-24",
+      "component_gap": "gap-6",
+      "internal_padding": "p-6 md:p-8"
+    },
+    "grid_systems": {
+      "dashboard_bento": "grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-[minmax(180px,auto)]",
+      "gallery_tetris": "grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4",
+      "duplicate_compare": "grid grid-cols-1 md:grid-cols-2 gap-8 items-start"
+    },
+    "containers": {
+      "max_width": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "glass_panel": "bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl shadow-2xl"
+    }
+  },
+  "components": {
+    "buttons": {
+      "default": "rounded-md font-medium transition-all duration-200 active:scale-95",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_rgba(59,130,246,0.3)]",
+      "ghost": "hover:bg-accent hover:text-accent-foreground"
+    },
+    "cards": {
+      "base": "bg-card border border-border/50 rounded-xl overflow-hidden hover:border-primary/30 transition-colors duration-300",
+      "interactive": "cursor-pointer hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+    },
+    "inputs": {
+      "base": "bg-input/50 border-border focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all rounded-md"
+    },
+    "navigation": {
+      "sidebar": "fixed left-0 top-0 h-full w-64 bg-card/95 backdrop-blur-md border-r border-border z-50",
+      "item": "flex items-center gap-3 px-4 py-3 rounded-md text-muted-foreground hover:text-foreground hover:bg-accent transition-colors"
+    },
+    "visual_enhancers": {
+      "glass_morphism": "backdrop-blur-xl bg-background/60 border border-white/5",
+      "neon_border": "border border-primary/50 shadow-[0_0_10px_rgba(59,130,246,0.2)]",
+      "grain_texture": "before:absolute before:inset-0 before:bg-[url('https://grainy-gradients.vercel.app/noise.svg')] before:opacity-5 before:pointer-events-none"
+    }
+  },
+  "motion": {
+    "transitions": {
+      "default": "transition-all duration-300 ease-in-out",
+      "hover": "transition-transform duration-200 ease-out"
+    },
+    "animations": {
+      "fade_in": "animate-in fade-in duration-500",
+      "slide_up": "animate-in slide-in-from-bottom-4 duration-500"
+    }
+  },
+  "assets": {
+    "icons": "lucide-react",
+    "image_urls": {
+      "nature": [
+        "https://images.unsplash.com/photo-1628022577059-488c2c258b45?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1662550112960-668bb38ad6c7?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1635363544070-a799859f0495?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1635416221479-7bc972c16e08?auto=format&fit=crop&w=800&q=80"
+      ],
+      "urban": [
+        "https://images.unsplash.com/photo-1642287040066-2bd340523289?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1642709322799-0934f267bade?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1646419814219-6460b96ebaf5?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1646724234243-48d60266910a?auto=format&fit=crop&w=800&q=80"
+      ]
+    }
+  },
+  "accessibility": {
+    "contrast_check": "Ensure text meets WCAG AA (4.5:1) against dark backgrounds.",
+    "focus_states": "Visible focus rings on all interactive elements.",
+    "aria_labels": "Required for all icon-only buttons."
+  },
+  "instructions_to_main_agent": [
+    "IMPERATIVE: Read this file before starting implementation.",
+    "This is a Dark Mode ONLY app. Do not implement light mode toggles.",
+    "Use 'Outfit' font for all headings to give a modern, tech feel.",
+    "Use 'Manrope' for body text for readability.",
+    "Dashboard Layout: Use the Bento Grid strategy. It must feel dense but organized.",
+    "Gallery Layout: Use Masonry/Tetris grid. Do not use simple equal squares.",
+    "Duplicate Review: Create a side-by-side comparison view (Original vs Duplicate) with clear metadata diffs.",
+    "Use the provided image URLs for mock data in the gallery.",
+    "Primary Color is Blue (#3b82f6). Use it for primary actions (Sync, Scan).",
+    "Destructive Color is Red (#ef4444). Use it for Delete actions.",
+    "Ensure all components are responsive (mobile-first)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for headers and overlays.",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements.",
+    "You MUST NOT center align the app container. This disrupts the human natural reading flow of text.",
+    "Always use modern button styles (pill-shaped or slightly rounded) with interaction animations.",
+    "NEVER use AI assistant Emoji characters like 🤖, 🧠, etc. for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, entrance animations.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Components MUST use named exports (export const ComponentName = ...).",
+    "Pages MUST use default exports (export default function PageName() {...}).",
+    "Use 'sonner' for toasts.",
+    "All interactive and key informational elements MUST include a data-testid attribute."
+  ]
+}
