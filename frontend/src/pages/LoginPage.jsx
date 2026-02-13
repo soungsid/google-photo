@@ -145,7 +145,7 @@ export default function LoginPage() {
                       name: "Utilisateur Démo",
                       picture: null
                     }));
-                    window.location.reload();
+                    navigate("/dashboard");
                   }}
                   className="w-full rounded-full"
                 >
