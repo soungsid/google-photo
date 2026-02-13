@@ -21,19 +21,32 @@ export const AuthProvider = ({ children }) => {
   useEffect(() => {
     const initAuth = async () => {
       const storedToken = localStorage.getItem("token");
+      const storedUser = localStorage.getItem("user");
+      
       if (storedToken) {
-        try {
-          const response = await axios.get(`${API}/auth/me`, {
-            headers: { Authorization: `Bearer ${storedToken}` }
-          });
-          setUser(response.data);
-          setToken(storedToken);
-        } catch (error) {
-          console.error("Auth init error:", error);
-          localStorage.removeItem("token");
-          localStorage.removeItem("user");
-          setToken(null);
-          setUser(null);
+        // Check if it's a demo token
+        if (storedToken === "demo-token" && storedUser) {
+          try {
+            setUser(JSON.parse(storedUser));
+            setToken(storedToken);
+          } catch (e) {
+            localStorage.removeItem("token");
+            localStorage.removeItem("user");
+          }
+        } else {
+          try {
+            const response = await axios.get(`${API}/auth/me`, {
+              headers: { Authorization: `Bearer ${storedToken}` }
+            });
+            setUser(response.data);
+            setToken(storedToken);
+          } catch (error) {
+            console.error("Auth init error:", error);
+            localStorage.removeItem("token");
+            localStorage.removeItem("user");
+            setToken(null);
+            setUser(null);
+          }
         }
       }
       setLoading(false);
